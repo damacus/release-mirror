@@ -71,7 +71,7 @@ GEM
     rubydex (0.4.4-arm64-darwin)
     rubydex (0.4.4-x86_64-darwin)
     rubydex (0.4.4-x86_64-linux)
-    sequel (5.110.0)
+    sequel (5.111.1)
       bigdecimal
     sinatra (4.2.2)
       logger (>= 1.6.0)
@@ -198,7 +198,7 @@ CHECKSUMS
   rubydex (0.4.4-arm64-darwin) sha256=e593b7a2b820e3d91ba3d6b7371916efe7c742b75d44f6eaa39cd04546211c09
   rubydex (0.4.4-x86_64-darwin) sha256=596c0820bc12c475321550dbb3320d8fe7f08f2f068565884ba3a02ca39acb50
   rubydex (0.4.4-x86_64-linux) sha256=6c9144ac21ec4455850bc3b087f0bdce350af9358429675610c9d61fb8bfccfd
-  sequel (5.110.0) sha256=c316335b352adb4109bb02ade237b1a6dbd493493def34542ce05893f62138ae
+  sequel (5.111.1) sha256=0dfe8b7e2d517e195604e62a8e531b29c451ce749aabc02178828c33a95d8b06
   sinatra (4.2.2) sha256=3a0e63c600eb65d7ad6fa0d597a9533f2870d1862cc63ab7b0f7f0ad449ad42f
   sorbet (0.6.13743) sha256=8767c6cd914c8c69688eeb2ef21510186979322665767e55a17b8d4a3c3b6b0c
   sorbet-runtime (0.6.13743) sha256=71d849499d28d1b265ece5fa3b291ad899b0df1a6477746e9e25593e2b1998c8
