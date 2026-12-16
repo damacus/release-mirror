@@ -80,15 +80,15 @@ GEM
       rack-protection (= 4.2.2)
       rack-session (>= 2.0.0, < 3)
       tilt (~> 2.0)
-    sorbet (0.6.13766)
-      sorbet-static (= 0.6.13766)
-    sorbet-runtime (0.6.13766)
-    sorbet-static (0.6.13766-aarch64-linux)
-    sorbet-static (0.6.13766-universal-darwin)
-    sorbet-static (0.6.13766-x86_64-linux)
-    sorbet-static-and-runtime (0.6.13766)
-      sorbet (= 0.6.13766)
-      sorbet-runtime (= 0.6.13766)
+    sorbet (0.6.13774)
+      sorbet-static (= 0.6.13774)
+    sorbet-runtime (0.6.13774)
+    sorbet-static (0.6.13774-aarch64-linux)
+    sorbet-static (0.6.13774-universal-darwin)
+    sorbet-static (0.6.13774-x86_64-linux)
+    sorbet-static-and-runtime (0.6.13774)
+      sorbet (= 0.6.13774)
+      sorbet-runtime (= 0.6.13774)
     spoom (1.8.13)
       erubi (>= 1.10.0)
       prism (>= 0.28.0)
@@ -200,12 +200,12 @@ CHECKSUMS
   rubydex (0.4.4-x86_64-linux) sha256=6c9144ac21ec4455850bc3b087f0bdce350af9358429675610c9d61fb8bfccfd
   sequel (5.111.1) sha256=0dfe8b7e2d517e195604e62a8e531b29c451ce749aabc02178828c33a95d8b06
   sinatra (4.2.2) sha256=3a0e63c600eb65d7ad6fa0d597a9533f2870d1862cc63ab7b0f7f0ad449ad42f
-  sorbet (0.6.13766) sha256=6b7bb04006f317559682297de8e5518d50118f200c35b7d38173afbf59046c03
-  sorbet-runtime (0.6.13766) sha256=47ba1f1eb67431d3b427788a4bcf0a5cb3c71afbd5d5e7f6b6ed5ba7ab0e7ec9
-  sorbet-static (0.6.13766-aarch64-linux) sha256=cd354a2a0f35e17f4f95d3ff222946fb4679a3c832b7b33e1af43c3c268207bc
-  sorbet-static (0.6.13766-universal-darwin) sha256=1c23b1e20185a31fd916cfd11082b60f1076474b60e660be5326a40e18337153
-  sorbet-static (0.6.13766-x86_64-linux) sha256=4f039a202f6ebd914e8286ed8123f7dd02e70ba6ec320414814828ab0723ed47
-  sorbet-static-and-runtime (0.6.13766) sha256=ed7672fc38685b7a98abbcb37c0ae503c5b57712363de376e3d58f656ba44158
+  sorbet (0.6.13774) sha256=cd19d25d896c98c345f9e82ed1b74c27508f95fd4ef722f4548520252178c19d
+  sorbet-runtime (0.6.13774) sha256=f6fec0588525a3c8782fe5730c7260e9d7c011bfb0e49d56cabe250a19237044
+  sorbet-static (0.6.13774-aarch64-linux) sha256=b3008bc0aed19baa9256abebbf653faa3ebb13a02368f1146201b701fec5049a
+  sorbet-static (0.6.13774-universal-darwin) sha256=b77ec5caf40835576b3610424f6c3cb9fa08852f64c75e242c74b0b9f7078c3c
+  sorbet-static (0.6.13774-x86_64-linux) sha256=66043a719e11c683ed51cdc2d12d093b881328ff2171a86b49d040234db62d40
+  sorbet-static-and-runtime (0.6.13774) sha256=19e88336a0ab734196257d56f63e280246ef36197096e4a865429c699c2a072b
   spoom (1.8.13) sha256=5d2d33c594356ca068d845683d6b6bc39fdc7414dee86ab4ea0b5755d45ebaed
   sqlite3 (2.10.2-aarch64-linux-gnu) sha256=e9aea2c2b3476fc875dd8a89313a9a2862818519c0186bfb5b56d6f57bb08d98
   sqlite3 (2.10.2-aarch64-linux-musl) sha256=4986fc40cdf21342362b72a941df28e95cfe0e644f3ad2532d948b157c39dbee
