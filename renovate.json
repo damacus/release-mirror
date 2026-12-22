@@ -20,6 +20,23 @@
       "matchPackageNames": ["node", "actions/node-versions"],
       "matchDatasources": ["node-version", "github-releases"],
       "groupName": "Node runtime"
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:checkedAutomerge"
+      ],
+      "matchPackageNames": [
+        "*"
+      ]
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:manualDigestUpdates"
+      ],
+      "matchUpdateTypes": [
+        "digest",
+        "pinDigest"
+      ]
     }
   ]
 }
