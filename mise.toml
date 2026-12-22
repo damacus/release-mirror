@@ -1,6 +1,6 @@
 [tools]
 ruby = "4.0.10"
-node = "26.15.0"
+node = "26.15.1"
 
 [tasks.test]
 run = "mise exec -- ruby -rbundler/setup -S rake test"
