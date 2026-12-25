@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/damacus/release-mirror/compare/v0.1.1...v0.1.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* gate Renovate automerge on age and CI ([e499a73](https://github.com/damacus/release-mirror/commit/e499a730850017662f2ec2edda67380524ddf1d1))
+
 ## [0.1.1](https://github.com/damacus/release-mirror/compare/v0.1.0...v0.1.1) (2026-11-09)
 
 
