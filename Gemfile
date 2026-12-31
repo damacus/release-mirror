@@ -1,5 +1,5 @@
 source 'https://rubygems.org'
-ruby '~> 4.0.9'
+ruby '~> 4.1.0'
 gem 'sinatra', '~> 4.2'
 gem 'puma', '~> 8.0'
 gem 'rackup', '~> 2.3'
